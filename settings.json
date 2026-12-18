@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "BananaSMP AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "BananaSMPAFKBot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "bananasmppak.mcsh.gg",
+    "port": 10417,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -27,13 +27,10 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
+      "enabled": false,
+      "repeat": false,
       "repeat-delay": 120,
-      "messages": [
-        "I'm a regular player",
-        "Subscribe to DarkZyroxYt!",
-        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+      "messages": []
       ]
     },
     "chat-log": true,
